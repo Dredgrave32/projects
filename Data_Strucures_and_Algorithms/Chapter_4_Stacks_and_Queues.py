@@ -1,4 +1,4 @@
-# Stacks and Queues do notare not about storing data but controlling the order you get that data back
+# Stacks and Queues are not about storing data but controlling the order you get that data back
 
 # --------------------------------------------STACKS-----------------------------------------------------
 

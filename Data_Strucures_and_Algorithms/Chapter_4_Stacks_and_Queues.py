@@ -25,4 +25,4 @@ def is_balanced(text):
 
 # FIFO First In First Out
 # Operates by bring the 1st element in via enqueue to the back of the list then removing one by dequeue from teh front of the list
-# 
+# When using a dequeue on and array is runs at O(n) but O(1) with a Linked list
